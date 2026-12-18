@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="ISO-8859-15"?>
+<meteodata>
+  <stations>
+    <station>
+      <id>ESCLM1300000013001A</id>
+      <location>Ciudad Real - Centro</location>
+      <pubDate>Fri, 18 Dec 2026 10:00:00 +0100</pubDate>
+      <stationdata>
+        <temperature><now>8.5</now><max>12.1</max><min>2.3</min></temperature>
+        <humidity><now>71</now><max>95</max><min>48</min></humidity>
+        <barometre><now>1018.2</now><max>1020.0</max><min>1015.5</min></barometre>
+        <wind><now>7.2</now><azimuth>225</azimuth><max>21.6</max></wind>
+        <rain><total>1.4</total></rain>
+      </stationdata>
+    </station>
+  </stations>
+</meteodata>

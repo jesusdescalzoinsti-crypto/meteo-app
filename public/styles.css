@@ -1,0 +1,20 @@
+:root { --bg:#f3f6fb; --card:#fff; --txt:#1c2733; --acc:#2563eb; --mut:#64748b; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, sans-serif; background:var(--bg); color:var(--txt); }
+header { display:flex; flex-wrap:wrap; gap:1rem; justify-content:space-between; align-items:center; padding:1rem 1.5rem; background:var(--acc); color:#fff; }
+h1 { margin:0; font-size:1.4rem; }
+button { background:#fff; color:var(--acc); border:0; padding:.6rem 1rem; border-radius:8px; font-weight:600; cursor:pointer; }
+button:disabled { opacity:.6; cursor:wait; }
+main { max-width:1000px; margin:0 auto; padding:1rem 1.5rem 3rem; }
+.sub { color:var(--mut); margin-top:-.5rem; }
+#mensaje { margin:0; padding:.6rem 1.5rem; min-height:2rem; }
+#mensaje.error { color:#b91c1c; } #mensaje.ok { color:#15803d; }
+.tarjetas { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:1rem; }
+.tarjeta { background:var(--card); border-radius:12px; padding:1rem; box-shadow:0 1px 4px #0001; }
+.tarjeta h3 { margin:0 0 .4rem; font-size:.9rem; color:var(--mut); }
+.tarjeta .valor { font-size:1.7rem; font-weight:700; }
+.tarjeta .det { font-size:.8rem; color:var(--mut); margin-top:.3rem; }
+.tabla-wrap { overflow-x:auto; background:var(--card); border-radius:12px; box-shadow:0 1px 4px #0001; }
+table { width:100%; border-collapse:collapse; font-size:.85rem; }
+th, td { padding:.5rem .7rem; text-align:right; border-bottom:1px solid #e5e9f0; white-space:nowrap; }
+th:first-child, td:first-child { text-align:left; }
